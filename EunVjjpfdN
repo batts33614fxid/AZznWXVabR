@@ -1,0 +1,17 @@
+```python
+import random
+
+animals = ['dog', 'cat', 'bird', 'elephant', 'lion']
+chosen_animal = random.choice(animals)
+print(f'The chosen animal is: {chosen_animal}')
+
+numbers = [1, 2, 3, 4, 5]
+random.shuffle(numbers)
+print(f'Shuffled numbers: {numbers}')
+
+def multiply(a, b):
+    return a * b
+
+result = multiply(5, 3)
+print(f'The result of multiplication is: {result}')
+```
